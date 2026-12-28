@@ -56,7 +56,7 @@ test('author, license and versions agree across package, plugin and action', () 
   assert.equal(plugin.version, pkg.version);
   assert.equal(market.plugins[0].version, pkg.version);
   assert.match(read('action.yml'), /^author: Athul Iyju Jacob <aijacob@oldport\.ae>$/m);
-  assert.match(read('LICENSE'), /Copyright \(c\) 2026 Athul Iyju Jacob/);
+  assert.match(read('NOTICE'), /Copyright 2026 Athul Iyju Jacob/);
   assert.match(read('README.md'), /Athul Iyju Jacob/);
   const changelog = read('CHANGELOG.md');
   assert.ok(changelog.includes(`## ${pkg.version}`));

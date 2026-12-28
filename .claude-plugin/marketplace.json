@@ -17,7 +17,7 @@
         "name": "Athul Iyju Jacob",
         "email": "aijacob@oldport.ae"
       },
-      "license": "MIT",
+      "license": "Apache-2.0",
       "keywords": ["open-graph", "link-preview", "seo"]
     }
   ]
