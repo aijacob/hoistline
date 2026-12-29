@@ -8,6 +8,6 @@
   },
   "homepage": "https://github.com/aijacob/hoistline",
   "repository": "https://github.com/aijacob/hoistline",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "keywords": ["open-graph", "og-image", "link-preview", "social", "seo", "wordpress"]
 }

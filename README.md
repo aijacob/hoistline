@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/aijacob/hoistline/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/aijacob/hoistline/actions/workflows/ci.yml/badge.svg"></a>
   <a href="https://www.npmjs.com/package/hoistline"><img alt="npm" src="https://img.shields.io/npm/v/hoistline"></a>
-  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
+  <a href="LICENSE"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache_2.0-blue"></a>
 </p>
 
 hoistline checks how a link previews on WhatsApp, LinkedIn, X, Facebook, Slack, Telegram, Discord and iMessage. It requests each page as each platform's own crawler, reads the raw HTML the way those crawlers do (no JavaScript), and tells you what each platform will show, what is broken, and the exact tags to fix it. It runs as a CLI, a GitHub Action, a Claude Code plugin and an agent skill.
@@ -321,6 +321,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Security reports: [SECURITY.md](SECURITY
 
 ## License
 
-MIT. Copyright (c) 2026 Athul Iyju Jacob. The bundled Inter font is under the SIL Open Font License 1.1 ([assets/fonts/OFL.txt](assets/fonts/OFL.txt)).
+Apache 2.0. Copyright (c) 2026 Athul Iyju Jacob. The bundled Inter font is under the SIL Open Font License 1.1 ([assets/fonts/OFL.txt](assets/fonts/OFL.txt)).
+
+**Using hoistline in your own project?** If you share it or something built on it, keep the [NOTICE](https://github.com/aijacob/hoistline/blob/main/NOTICE) file with it, as the license asks. A visible credit is optional and always welcome:
+
+```md
+[![Made with hoistline](https://img.shields.io/badge/made_with-hoistline-blue)](https://github.com/aijacob/hoistline)
+```
 
 Author: Athul Iyju Jacob <aijacob@oldport.ae>
